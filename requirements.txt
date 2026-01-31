@@ -1,0 +1,7 @@
+dbt-snowflake
+snowflake-connector-python
+boto3
+polars
+pyarrow
+requests
+python-dotenv
